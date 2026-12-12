@@ -1,4 +1,4 @@
-module github.com/mjl-/goreleases
+module xmjl.nl/goreleases
 
 go 1.25.0
 
